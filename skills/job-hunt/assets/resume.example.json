@@ -1,0 +1,102 @@
+{
+  "name": "Asha Example",
+  "contact": {
+    "location": "Pune, India (open to remote)",
+    "email": "asha@example.com",
+    "phone": "+91 00000 00000",
+    "links": [
+      { "url": "https://example.com" },
+      { "text": "github.com/asha-example", "url": "https://example.com/github" }
+    ]
+  },
+  "theme": { "accent": "#2451c7" },
+  "bullets": {
+    "ship_orders": {
+      "label": "Order tracking",
+      "text": "Built the live order screen in **React and WebSockets** for 40 warehouse staff; late dispatches fell from 12% to 5% in three months.",
+      "source": "made-up example; would be the operations report of March 2025"
+    },
+    "ship_system": {
+      "label": "Component library",
+      "text": "Turned 25 repeated screens into a shared **TypeScript** component library with keyboard support and Storybook pages.",
+      "source": "made-up example; would be the repository"
+    },
+    "ship_api": {
+      "label": "Orders API",
+      "text": "Wrote the **Node.js and PostgreSQL** API behind the order screen, with tests around every status change.",
+      "source": "made-up example; would be the repository"
+    },
+    "studio_sites": {
+      "label": "Client sites",
+      "text": "Built 9 marketing sites in **Next.js** from Figma files, each scoring 95 or more for accessibility in Lighthouse.",
+      "source": "made-up example; would be the Lighthouse reports"
+    },
+    "studio_forms": {
+      "label": "Booking forms",
+      "text": "Rewrote a clinic's booking form as three short steps after watching 8 patients use the old one.",
+      "source": "made-up example; would be the research notes"
+    }
+  },
+  "experience": [
+    {
+      "company": "Sample Logistics",
+      "where": "Pune, India",
+      "dates": "Jun 2024 - Present",
+      "roles": [{ "key": "ship", "title": "Frontend Engineer" }]
+    },
+    {
+      "company": "Placeholder Studio",
+      "where": "Remote",
+      "dates": "Jan 2023 - May 2024",
+      "roles": [{ "key": "studio", "title": "Web Developer" }]
+    }
+  ],
+  "projects": {
+    "tides": {
+      "name": "Tide Times",
+      "url": "https://example.com/tides",
+      "stack": "React, SVG",
+      "text": "A tide chart that works offline and can be read with a screen reader.",
+      "source": "made-up example"
+    },
+    "notes": {
+      "name": "Plain Notes",
+      "url": "https://example.com/notes",
+      "stack": "TypeScript, IndexedDB",
+      "text": "A notes app that keeps everything on the device and opens in under a second.",
+      "source": "made-up example"
+    }
+  },
+  "skills": {
+    "front": { "label": "Front end", "items": "React, TypeScript, JavaScript, Next.js, HTML, CSS" },
+    "quality": { "label": "Quality", "items": "Testing Library, Playwright, WCAG 2.1, Lighthouse" },
+    "back": { "label": "Back end", "items": "Node.js, PostgreSQL, REST APIs, WebSockets" }
+  },
+  "education": [
+    { "degree": "B.E., Computer Engineering", "school": "Example Institute of Technology", "detail": "GPA 8.1/10", "year": 2022 }
+  ],
+  "achievements": ["Spoke about accessible charts at a local React meetup in 2025."],
+  "versions": {
+    "Frontend_Engineer": {
+      "title": "Frontend Engineer",
+      "headline": "Frontend Engineer | React, TypeScript, Accessibility",
+      "summary": "Frontend engineer with three years of **React** work, from marketing sites to a live order screen used by 40 warehouse staff. I care about interfaces that stay fast and that everyone can use.",
+      "bullets": { "ship": ["ship_orders", "ship_system"], "studio": ["studio_sites", "studio_forms"] },
+      "projects": ["tides", "notes"],
+      "skills": ["front", "quality", "back"],
+      "stats": [
+        { "number": "12% to 5%", "label": "late dispatches after the new order screen" },
+        { "number": "25", "label": "screens moved to one component library" },
+        { "number": "9", "label": "client sites shipped" }
+      ]
+    },
+    "Full_Stack_Engineer": {
+      "title": "Full-Stack Engineer",
+      "headline": "Full-Stack Engineer | React, Node.js, PostgreSQL",
+      "summary": "Engineer who builds the screen and the **Node.js** API behind it. At Sample Logistics I own order tracking from the database to the display on the warehouse wall.",
+      "bullets": { "ship": ["ship_api", "ship_orders", "ship_system"], "studio": ["studio_sites"] },
+      "projects": ["notes"],
+      "skills": ["back", "front", "quality"]
+    }
+  }
+}

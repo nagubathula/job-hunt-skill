@@ -1,0 +1,7 @@
+# Personal data never belongs in this repository
+job-hunt-data/
+out/
+
+__pycache__/
+*.pyc
+.DS_Store
